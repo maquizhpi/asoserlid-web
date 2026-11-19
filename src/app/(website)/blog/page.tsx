@@ -7,6 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Blog | ASOSERLID",
   description: "Artículos y buenas prácticas de limpieza profesional y bioseguridad.",
+  alternates: { canonical: "/blog" },
 };
 
 export default async function BlogPage() {

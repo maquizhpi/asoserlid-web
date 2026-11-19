@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 const fieldClass =
   "w-full rounded-md border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#218F93] focus:ring-4 focus:ring-[#33C3C9]/15";
@@ -129,7 +130,15 @@ export default function ContactForm({ defaultService }: { defaultService?: strin
           onChange={(e) => setForm({ ...form, aceptaDatos: e.target.checked })}
         />
         <span>
-          Acepto el tratamiento de mis datos personales conforme a la politica de privacidad y proteccion de datos personales.
+          Acepto el tratamiento de mis datos personales conforme a la{" "}
+          <Link href="/politica-privacidad" className="font-semibold text-[#173C61] underline underline-offset-2">
+            politica de privacidad
+          </Link>{" "}
+          y{" "}
+          <Link href="/proteccion-datos-personales" className="font-semibold text-[#173C61] underline underline-offset-2">
+            proteccion de datos personales
+          </Link>
+          .
         </span>
       </label>
 

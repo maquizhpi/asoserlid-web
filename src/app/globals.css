@@ -34,8 +34,10 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-a {
-  color: inherit;
+@layer base {
+  a {
+    color: inherit;
+  }
 }
 
 img {

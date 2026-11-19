@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Política de Privacidad | ASOSERLID",
   description:
     "Política de privacidad de ASOSERLID para el tratamiento de datos personales recibidos por la página web.",
+  alternates: { canonical: "/politica-privacidad" },
 };
 
 export default function PoliticaPrivacidadPage() {

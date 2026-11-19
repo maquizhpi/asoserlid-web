@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: `${post.title} | ASOSERLID`,
     description: post.excerpt,
+    alternates: { canonical: `/blog/${encodeURIComponent(post.slug)}` },
     openGraph: {
       title: post.title,
       description: post.excerpt,

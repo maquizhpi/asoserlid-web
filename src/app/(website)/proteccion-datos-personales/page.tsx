@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Protección de Datos Personales | ASOSERLID",
   description:
     "Política de protección de datos personales de ASOSERLID y definición del tratamiento de datos personales.",
+  alternates: { canonical: "/proteccion-datos-personales" },
 };
 
 export default function ProteccionDatosPersonalesPage() {

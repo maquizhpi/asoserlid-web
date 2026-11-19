@@ -1,7 +1,9 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "ASOSERLID - Limpieza y Desinfección",
   description: "ASOSERLID ofrece servicios profesionales de limpieza y desinfección con normas de calidad ISO/IEC 17024.",
   icons: {
