@@ -258,7 +258,7 @@ export default function HomeClient() {
             </div>
             <nav aria-label="Servicios principales" className="mt-8 max-w-2xl">
               <ul className="grid gap-3 sm:grid-cols-3">
-                {servicePages.map((page) => (
+                {servicePages.filter((page) => page.featured).map((page) => (
                   <li key={page.slug}>
                     <Link
                       href={servicePath(page.slug)}

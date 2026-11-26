@@ -199,7 +199,7 @@ export default async function ServicePageRoute({ params }: { params: Params }) {
       <section className="px-4 py-12">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-xl font-bold text-[#173C61]">Otros servicios de limpieza en Ambato</h2>
-          <ul className="mt-4 flex flex-col gap-3 sm:flex-row">
+          <ul className="mt-4 flex flex-wrap gap-3">
             {otherPages.map((item) => (
               <li key={item.slug}>
                 <Link

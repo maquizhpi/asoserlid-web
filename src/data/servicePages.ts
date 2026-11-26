@@ -14,7 +14,9 @@ export type ServicePage = {
   metaDescription: string;
   h1: string;
   intro: string;
-  image: { src: string; alt: string; width: number; height: number };
+  image: { src: string; alt: string };
+  /** Se muestra como acceso destacado en la portada. */
+  featured?: boolean;
   includesTitle: string;
   includes: string[];
   includesNote: string;
@@ -30,6 +32,7 @@ export type ServicePage = {
 export const servicePages: ServicePage[] = [
   {
     slug: "limpieza-de-casas-ambato",
+    featured: true,
     shortLabel: "Limpieza de casas y departamentos",
     formService: "Limpieza de casas y departamentos",
     cardKeywords: ["hogar", "casa", "departamento", "vivienda"],
@@ -42,8 +45,6 @@ export const servicePages: ServicePage[] = [
     image: {
       src: "/hogar1.jpg",
       alt: "Personal de limpieza con guantes limpiando una mesa y trapeando el piso de una sala",
-      width: 900,
-      height: 600,
     },
     includesTitle: "Qué incluye la limpieza de tu casa",
     includes: [
@@ -75,6 +76,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "limpieza-de-oficinas-ambato",
+    featured: true,
     shortLabel: "Limpieza de oficinas y edificios",
     formService: "Limpieza de oficinas y edificios",
     cardKeywords: ["oficina", "edificio"],
@@ -87,8 +89,6 @@ export const servicePages: ServicePage[] = [
     image: {
       src: "/oficina2.jpg",
       alt: "Equipo de limpieza aspirando el piso y limpiando ventanas y escritorios de una oficina",
-      width: 1000,
-      height: 666,
     },
     includesTitle: "Qué incluye la limpieza de oficinas",
     includes: [
@@ -120,6 +120,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "limpieza-hospitalaria-ambato",
+    featured: true,
     shortLabel: "Limpieza hospitalaria",
     formService: "Limpieza hospitalaria",
     cardKeywords: ["hospital", "clinica", "salud"],
@@ -132,8 +133,6 @@ export const servicePages: ServicePage[] = [
     image: {
       src: "/hospital.jpg",
       alt: "Operaria de ASOSERLID con careta, mascarilla y guantes limpiando el piso de una sala de hemodiálisis",
-      width: 2000,
-      height: 2000,
     },
     includesTitle: "Cómo trabajamos en establecimientos de salud",
     includes: [
@@ -170,6 +169,240 @@ export const servicePages: ServicePage[] = [
     whatsappMessage:
       "Hola ASOSERLID, necesito una propuesta de limpieza hospitalaria en Ambato. Establecimiento: ___. Áreas a intervenir: ___. Horarios y frecuencia: ___.",
     ctaLabel: "Solicitar propuesta por WhatsApp",
+  },
+  {
+    slug: "limpieza-especializada-ambato",
+    shortLabel: "Limpieza especializada",
+    formService: "Limpieza especializada",
+    cardKeywords: ["especializada", "industrial", "post-obra", "postobra"],
+    seoTitle: "Limpieza especializada e industrial en Ambato | ASOSERLID",
+    metaDescription:
+      "Limpieza especializada en Ambato para industrias, plantas de producción, post-obra y zonas de difícil acceso. El alcance se define tras una visita técnica.",
+    h1: "Limpieza especializada e industrial en Ambato",
+    intro:
+      "Atendemos espacios que necesitan procedimientos específicos en Ambato: industrias, plantas de producción, obras recién terminadas y zonas de difícil acceso. Un técnico visita el lugar, evalúa sus riesgos y define el procedimiento y la cotización.",
+    image: {
+      src: "/work3.jpg",
+      alt: "Personal de ASOSERLID trapeando un pasillo junto a un letrero de piso mojado",
+    },
+    includesTitle: "Qué incluye la limpieza especializada",
+    includes: [
+      "Limpieza post-obra: retiro de polvo, residuos de construcción y restos de pintura o cemento en superficies.",
+      "Limpieza de áreas industriales y plantas de producción.",
+      "Trabajos en altura y en espacios de difícil acceso, con personal capacitado y equipo de protección.",
+      "Uso de químicos y equipos según su ficha técnica y las condiciones del espacio.",
+    ],
+    includesNote:
+      "Cada trabajo es distinto. El procedimiento, el personal, los equipos y el valor se definen después de la visita técnica, según el tipo de espacio y sus riesgos.",
+    audienceTitle: "Para quién es este servicio",
+    audience: [
+      "Industrias y plantas de producción.",
+      "Constructoras y propietarios que entregan una obra terminada.",
+      "Empresas con áreas en altura o de difícil acceso.",
+    ],
+    extraSections: [
+      {
+        title: "Seguridad en el trabajo",
+        paragraphs: [
+          "Antes de empezar revisamos con su equipo las normas de seguridad del lugar, los accesos y los horarios permitidos. Nuestro personal trabaja con equipo de protección personal y recibe capacitación en trabajos en alturas y manejo de químicos.",
+        ],
+      },
+    ],
+    quoteTitle: "Datos para cotizar la limpieza especializada",
+    quoteData: [
+      "Tipo de espacio: planta industrial, obra terminada, bodega u otro.",
+      "Ubicación en Ambato y superficie aproximada.",
+      "Si hay trabajos en altura o zonas de difícil acceso.",
+      "Fecha y horarios disponibles para el trabajo.",
+    ],
+    whatsappMessage:
+      "Hola ASOSERLID, necesito una cotización de limpieza especializada en Ambato. Tipo de espacio: ___. Ubicación: ___. Superficie aproximada: ___ m2.",
+    ctaLabel: "Cotizar limpieza especializada por WhatsApp",
+  },
+  {
+    slug: "sanitizacion-de-ambientes-ambato",
+    shortLabel: "Sanitización de ambientes",
+    formService: "Sanitización de ambientes",
+    cardKeywords: ["sanitizacion"],
+    seoTitle: "Sanitización y desinfección de ambientes en Ambato | ASOSERLID",
+    metaDescription:
+      "Sanitización de ambientes en Ambato para viviendas, oficinas, comercios e instituciones, con nebulización y desinfección de superficies. Cotiza tras una visita técnica.",
+    h1: "Sanitización de ambientes en Ambato",
+    intro:
+      "Desinfectamos viviendas, oficinas, comercios e instituciones en Ambato para reducir virus, bacterias y hongos en ambientes y superficies. Un técnico revisa el espacio y define el método de aplicación y la cotización.",
+    image: {
+      src: "/fumigacion.webp",
+      alt: "Técnico con traje y equipo de protección aplicando nebulización en el exterior de una vivienda",
+    },
+    includesTitle: "Qué incluye la sanitización",
+    includes: [
+      "Nebulización en frío (ULV) de ambientes cerrados.",
+      "Pulverización y desinfección de superficies de contacto frecuente.",
+      "Productos desinfectantes aprobados, aplicados según su ficha técnica.",
+      "Reporte de la aplicación realizada.",
+    ],
+    includesNote:
+      "El método, los productos y la frecuencia se eligen según el nivel de riesgo y el uso del espacio. El alcance y el valor se definen después de la visita técnica.",
+    audienceTitle: "Para quién es este servicio",
+    audience: [
+      "Familias que quieren desinfectar su vivienda.",
+      "Oficinas, comercios y locales con atención al público.",
+      "Instituciones educativas, públicas y de salud.",
+    ],
+    extraSections: [
+      {
+        title: "Antes y después de la aplicación",
+        paragraphs: [
+          "Te indicamos cómo preparar el espacio y cuánto tiempo esperar antes de volver a usarlo. Así la desinfección es segura para las personas y efectiva en el ambiente.",
+        ],
+      },
+    ],
+    quoteTitle: "Datos para cotizar la sanitización",
+    quoteData: [
+      "Tipo de espacio: vivienda, oficina, comercio o institución.",
+      "Sector de Ambato y superficie aproximada.",
+      "Motivo de la sanitización: preventiva, por un caso de contagio u otro.",
+      "Fecha y horario deseados.",
+    ],
+    whatsappMessage:
+      "Hola ASOSERLID, necesito una cotización de sanitización de ambientes en Ambato. Tipo de espacio: ___. Sector: ___. Superficie aproximada: ___ m2.",
+    ctaLabel: "Cotizar sanitización por WhatsApp",
+  },
+  {
+    slug: "limpieza-de-centros-comerciales-ambato",
+    shortLabel: "Limpieza de centros comerciales y retail",
+    formService: "Limpieza de centros comerciales y retail",
+    cardKeywords: ["comercial", "retail", "tienda"],
+    seoTitle: "Limpieza de centros comerciales y tiendas en Ambato | ASOSERLID",
+    metaDescription:
+      "Limpieza de centros comerciales, tiendas y locales en Ambato: pasillos, vitrinas, baños y patios de comidas, en horario diurno o nocturno. Cotiza tras una visita técnica.",
+    h1: "Limpieza de centros comerciales y retail en Ambato",
+    intro:
+      "Mantenemos centros comerciales, tiendas y locales de Ambato con mucha afluencia de personas. Nos adaptamos a sus horarios de atención para que los clientes encuentren siempre un espacio limpio. Un técnico visita el lugar y define el plan y la cotización.",
+    image: {
+      src: "/retail3.jpg",
+      alt: "Operaria conduciendo una fregadora de pisos en el pasillo de un centro comercial",
+    },
+    includesTitle: "Qué incluye la limpieza de centros comerciales",
+    includes: [
+      "Limpieza de pasillos, áreas comunes y accesos.",
+      "Vitrinas, cristales y superficies de exhibición accesibles.",
+      "Limpieza y desinfección continua de baños.",
+      "Patios de comidas y zonas de alimentación.",
+      "Uso de maquinaria para el cuidado de pisos en áreas amplias.",
+    ],
+    includesNote:
+      "Trabajamos en horario diurno, nocturno o mixto según la operación del local. El personal, los turnos y el valor se definen después de la visita técnica.",
+    audienceTitle: "Para quién es este servicio",
+    audience: [
+      "Administraciones de centros comerciales.",
+      "Cadenas de tiendas, supermercados y locales comerciales.",
+      "Negocios con alta afluencia de público.",
+    ],
+    extraSections: [],
+    quoteTitle: "Datos para cotizar la limpieza de tu local",
+    quoteData: [
+      "Tipo de establecimiento y ubicación en Ambato.",
+      "Superficie aproximada y número de baños.",
+      "Horario de atención al público y horarios disponibles para limpiar.",
+      "Frecuencia o turnos que necesitas cubrir.",
+    ],
+    whatsappMessage:
+      "Hola ASOSERLID, necesito una cotización de limpieza para un centro comercial o local en Ambato. Tipo de establecimiento: ___. Superficie aproximada: ___ m2. Horario: ___.",
+    ctaLabel: "Cotizar limpieza comercial por WhatsApp",
+  },
+  {
+    slug: "mantenimiento-de-areas-verdes-ambato",
+    shortLabel: "Mantenimiento de áreas verdes",
+    formService: "Limpieza y mantenimiento de áreas verdes",
+    cardKeywords: ["areas verdes", "jardin", "jardineria"],
+    seoTitle: "Mantenimiento de jardines y áreas verdes en Ambato | ASOSERLID",
+    metaDescription:
+      "Mantenimiento de jardines y áreas verdes en Ambato: poda, riego, fertilización, control fitosanitario y limpieza perimetral. Cotiza tras una visita técnica.",
+    h1: "Mantenimiento de áreas verdes y jardines en Ambato",
+    intro:
+      "Cuidamos jardines y áreas verdes de viviendas, conjuntos, empresas e instituciones en Ambato, con prácticas seguras y respetuosas con el ambiente. Un técnico visita el lugar y define el plan de mantenimiento y la cotización.",
+    image: {
+      src: "/jardin3.jpg",
+      alt: "Área verde con césped cortado, arbustos podados y juegos infantiles de madera",
+    },
+    includesTitle: "Qué incluye el mantenimiento de áreas verdes",
+    includes: [
+      "Corte de césped y poda de arbustos y plantas.",
+      "Riego de jardines y áreas verdes.",
+      "Fertilización y control fitosanitario.",
+      "Limpieza perimetral y retiro de residuos verdes.",
+      "Renovación de áreas verdes, según lo acordado.",
+    ],
+    includesNote:
+      "El mantenimiento puede ser periódico o puntual. Las tareas, la frecuencia y el valor se definen después de la visita técnica, según el tamaño y el estado del área.",
+    audienceTitle: "Para quién es este servicio",
+    audience: [
+      "Viviendas con jardín y conjuntos residenciales.",
+      "Empresas e instituciones con áreas verdes.",
+      "Escuelas, parques y espacios recreativos.",
+    ],
+    extraSections: [],
+    quoteTitle: "Datos para cotizar el mantenimiento",
+    quoteData: [
+      "Ubicación del área verde en Ambato.",
+      "Superficie aproximada del área verde.",
+      "Tareas que necesitas: corte, poda, riego, fertilización u otras.",
+      "Frecuencia deseada: semanal, quincenal, mensual o puntual.",
+    ],
+    whatsappMessage:
+      "Hola ASOSERLID, necesito una cotización de mantenimiento de áreas verdes en Ambato. Ubicación: ___. Superficie aproximada: ___ m2. Frecuencia: ___.",
+    ctaLabel: "Cotizar mantenimiento por WhatsApp",
+  },
+  {
+    slug: "fumigacion-y-control-de-plagas-ambato",
+    shortLabel: "Fumigación y control de plagas",
+    formService: "Fumigación, desinfección y desratización",
+    cardKeywords: ["fumigacion", "desratizacion", "plaga"],
+    seoTitle: "Fumigación y control de plagas en Ambato | ASOSERLID",
+    metaDescription:
+      "Fumigación, desinfección y desratización en Ambato para viviendas, negocios e instituciones. Inspección, plan de control y seguimiento definidos tras una visita técnica.",
+    h1: "Fumigación, desinfección y desratización en Ambato",
+    intro:
+      "Controlamos insectos, roedores y otras plagas en viviendas, negocios e instituciones de Ambato. Un técnico inspecciona el lugar, identifica la plaga y propone el tratamiento y la cotización.",
+    image: {
+      src: "/fumigar.jpg",
+      alt: "Técnico con casco, mascarilla y traje de protección fumigando las plantas de un jardín",
+    },
+    includesTitle: "Cómo trabajamos el control de plagas",
+    includes: [
+      "Inspección y diagnóstico del tipo de plaga y de las zonas afectadas.",
+      "Plan de control con manejo integrado de plagas.",
+      "Aplicación de productos autorizados según su ficha técnica.",
+      "Desratización con ubicación y revisión de cebos.",
+      "Seguimiento para comprobar el resultado del tratamiento.",
+    ],
+    includesNote:
+      "El tratamiento depende de la plaga, del nivel de infestación y del uso del espacio. El plan, la frecuencia y el valor se definen después de la inspección.",
+    audienceTitle: "Para quién es este servicio",
+    audience: [
+      "Viviendas y conjuntos residenciales.",
+      "Restaurantes, bodegas y negocios de alimentos.",
+      "Empresas, instituciones y establecimientos de salud.",
+    ],
+    extraSections: [
+      {
+        title: "Antes y después del tratamiento",
+        paragraphs: [
+          "Te indicamos cómo preparar el lugar, qué cuidados tener con personas, mascotas y alimentos, y cuánto tiempo esperar antes de volver a usar el espacio.",
+        ],
+      },
+    ],
+    quoteTitle: "Datos para cotizar la fumigación",
+    quoteData: [
+      "Tipo de plaga: insectos, roedores u otra.",
+      "Tipo de espacio y sector de Ambato.",
+      "Superficie aproximada.",
+      "Fecha y horario deseados.",
+    ],
+    whatsappMessage:
+      "Hola ASOSERLID, necesito una cotización de fumigación o control de plagas en Ambato. Tipo de plaga: ___. Tipo de espacio: ___. Sector: ___.",
+    ctaLabel: "Cotizar fumigación por WhatsApp",
   },
 ];
 
